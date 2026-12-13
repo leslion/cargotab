@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CargoTab</title>
+    <link rel="stylesheet" href="popup.css">
+    <script type="module" src="popup.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="brand">
+        <img src="icons/cargotab-128.png" alt="" width="56" height="56">
+        <div>
+          <h1>CargoTab</h1>
+          <p>Carry your tabs anywhere.</p>
+        </div>
+      </header>
+
+      <div class="actions">
+        <button type="button" data-scope="selected" aria-describedby="select-hint">
+          <span class="action-icon action-icon--selected" aria-hidden="true"></span>
+          <span>
+            <span class="action-label">Copy Selected Tabs</span>
+            <span class="action-hint" id="select-hint">Select with Ctrl, ⌘, or Shift</span>
+          </span>
+        </button>
+        <button type="button" data-scope="current">
+          <span class="action-icon action-icon--current" aria-hidden="true"></span>
+          <span class="action-label">Copy Current Window</span>
+        </button>
+        <button type="button" data-scope="all">
+          <span class="action-icon action-icon--all" aria-hidden="true"></span>
+          <span class="action-label">Copy All Windows</span>
+        </button>
+      </div>
+
+      <p class="status" id="status" role="status" aria-atomic="true">Copies URLs, one per line.</p>
+    </main>
+  </body>
+</html>
