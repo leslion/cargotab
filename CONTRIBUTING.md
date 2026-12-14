@@ -2,9 +2,15 @@
 
 Use [GitHub Issues](https://github.com/leslion/cargotab/issues) for bugs and feature ideas. Include your browser and version, steps to reproduce, and the expected and actual results. Use sample URLs and remove private information from screenshots.
 
+## Install from source
+
+1. [Download the source ZIP](https://github.com/leslion/cargotab/archive/refs/heads/main.zip) and extract it, or clone this repository.
+2. Open `chrome://extensions` or `edge://extensions` and enable **Developer mode**.
+3. Choose **Load unpacked** and select the [`extension` folder](extension/).
+
 ## Local development
 
-Fork the repository, clone your fork and create a branch. Follow the [local installation instructions](README.md#install-locally). No build or dependency installation is needed. After editing the source, reload CargoTab on the browser's extensions page and reopen the popup.
+To contribute changes, fork the repository, clone your fork and create a branch. [Load your local copy](#install-from-source) directly. No build or dependency installation is needed. After editing the source, reload CargoTab on the browser's extensions page and reopen the popup.
 
 - [`popup.html`](extension/popup.html), [`popup.css`](extension/popup.css) and [`popup.js`](extension/popup.js) define the toolbar popup.
 - [`background.js`](extension/background.js) registers the tab menu and displays feedback on the toolbar. The menu requires browser support for tab context menus and [service worker clipboard writes](https://developer.chrome.com/docs/extensions/reference/api/offscreen#reasons).

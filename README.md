@@ -4,16 +4,12 @@
 
 Copy URLs from selected tabs, one window, or all windows in Google Chrome and Microsoft Edge. CargoTab puts one URL per line on your clipboard, preserving tab order and duplicate links.
 
+**[Add to Chrome](https://chromewebstore.google.com/detail/cargotab/oiailonnmcglpbkkbjjcgalpodnfebgk)** · **[Get it for Microsoft Edge](https://microsoftedge.microsoft.com/addons/detail/cargotab/ccfdbdigodffeimefmpbdbmaofkafhep)** · [Install from source](CONTRIBUTING.md#install-from-source)
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/popup-dark.png">
   <img src="docs/assets/popup-light.png" alt="CargoTab copying three tabs, with the resulting list of URLs" width="700">
 </picture>
-
-## Install locally
-
-1. [Download the source ZIP](https://github.com/leslion/cargotab/archive/refs/heads/main.zip) and extract it, or clone this repository.
-2. Open `chrome://extensions` or `edge://extensions` and enable **Developer mode**.
-3. Choose **Load unpacked** and select the [`extension` folder](extension/).
 
 ## How to use
 
